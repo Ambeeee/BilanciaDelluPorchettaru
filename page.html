@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="action.js"></script>
+    <title>Bilancia dellu Porchettaru</title>
+</head>
+<body>
+    <div id="ambe">by Ambe</div>
+    <div id="title">
+    <h3>farza! come</h3>
+    <h1>La Bilancia</h1>
+    <h2>Dellu Porchettaru</h2>
+    </div>
+
+    <section>
+        <div class="ip">
+            <label for="peso">Pesete mbo'?</label><br>
+            <input type="number" id="peso" placeholder="senza sfonna' la bilancia">
+        </div>
+
+        <div class="ip">
+            <label for="altezza">Quanno si ardu (o arda)?</label><br>
+            <input type="number" id="altezza" placeholder="in cm, no leghe marine eh">
+        </div>
+
+        <div class="ip">
+            <p>O' grasso?</p>
+            <p id="percent"></p>
+        </div>
+
+        <div class="ip">
+            <button onclick="dimme()">Comme sto?</button>
+        </div>
+
+        <div id="giudizio"></div>
+    </section>
+
+
+</body>
+</html>
